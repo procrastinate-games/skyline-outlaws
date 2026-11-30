@@ -27,4 +27,4 @@ npx --yes github:procrastinate-games/game-publisher#v1
 
 ## Play more browser games
 
-Find this game and the rest of the collection at [Games to Procrastinate To](https://procrastinate.games/).
+[Play Skyline Outlaws: Jet Chase](https://procrastinate.games/games/skyline-outlaws/) and browse the rest of the collection at [Games to Procrastinate To](https://procrastinate.games/).
